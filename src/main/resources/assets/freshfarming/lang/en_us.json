@@ -1,0 +1,13 @@
+{
+  "itemGroup.freshfarming": "Example Mod Tab",
+  "block.freshfarming.example_block": "Example Block",
+  "item.freshfarming.example_item": "Example Item",
+
+  "freshfarming.configuration.title": "Fresh Farming Configs",
+  "freshfarming.configuration.section.freshfarming.common.toml": "Fresh Farming Configs",
+  "freshfarming.configuration.section.freshfarming.common.toml.title": "Fresh Farming Configs",
+  "freshfarming.configuration.items": "Item List",
+  "freshfarming.configuration.logDirtBlock": "Log Dirt Block",
+  "freshfarming.configuration.magicNumberIntroduction": "Magic Number Text",
+  "freshfarming.configuration.magicNumber": "Magic Number"
+}
